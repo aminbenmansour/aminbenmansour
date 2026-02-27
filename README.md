@@ -5,13 +5,28 @@ Software Engineer
 ------------------------------------------------
 <img src="https://img.shields.io/github/followers/aminbenmansour?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
 
-*   🌍  I'm based in Tunisia
-*   ✉️  You can contact me at [amin.benmansour.10@gmail.com](mailto:amin.benmansour.10@gmail.com)
-*   🧠  I'm learning Self-Sovereign Identity (SSI) through KERI (Key Event Receipt Infrastructure) and ACDC (Authentic Chained Data Container) & Zero-Knowledge Proof (ZKP)
-*   👷  I'm building applications with React, NestJs and Typescript. Rust and Go enthusiast
-*   🔮  Hands-on experience with Kubernetes and Istio
-*   🤝  I'm open to collaborating on projects I am currently learning about
-*   ⚡  Cats are the best<a href="https://www.github.com/aminbenmansour" target="_blank" rel="noreferrer">
+*   🌍  I am a Tunisian based in Germany 🇹🇳📍🇩🇪
+
+*   ✉️  You can contact me at [amin.benmansour.dev@gmail.com](mailto:amin.benmansour.dev@gmail.com).
+
+*   🧑‍🚀 Proud Kubeastronaut and AWS Certified Solution Architect.
+
+*   🧠 I maintain a continuous improvement mindset, practice self-critical thinking, and actively seek constructive feedback, especially when it highlights areas for growth. 
+*   🧠 I strongly value clear communication and take pride in working autonomously.
+
+*   👷  I passionate about deepening my knowledge of designing, building, and maintaining scalable, reliable infrastructure using automated and declarative approaches.
+   
+*   🔮  Passionate about Linux and open-source technologies, I strongly value ownership and digital sovereignty. I self-host the majority of my infrastructure on personal hardware, while also possessing hands-on expertise with AWS in production environments.
+
+*   🤝  I am always open to connecting and collaborating with like-minded professionals. My core areas of expertise include:
+    *   Linux System Administration
+    *   Cloud and DevOps Engineering
+    *   Site Reliability Engineering
+    *   Platform Engineering
+
+  
+  
+<a href="https://www.github.com/aminbenmansour" target="_blank" rel="noreferrer">
   
 ### Skills 
 <p align="left">
